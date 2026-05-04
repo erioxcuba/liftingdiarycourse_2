@@ -8,7 +8,17 @@
       "mcp__neon__list_projects",
       "mcp__neon__get_database_tables",
       "mcp__neon__describe_table_schema",
-      "mcp__neon__run_sql_transaction"
+      "mcp__neon__run_sql_transaction",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\erasc\\\\liftingdiarycourse_2\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Sort-Object)",
+      "PowerShell(tree *)",
+      "Bash(npx tsc *)",
+      "PowerShell(npx tsc --noEmit 2>&1 | Select-Object -First 30)",
+      "Bash(not exist *)",
+      "PowerShell(New-Item *)",
+      "Bash(npx shadcn@latest *)",
+      "PowerShell(npx shadcn@latest add calendar popover card --yes 2>&1)"
     ]
   },
   "enabledMcpjsonServers": [
