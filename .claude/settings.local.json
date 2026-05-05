@@ -18,7 +18,9 @@
       "Bash(not exist *)",
       "PowerShell(New-Item *)",
       "Bash(npx shadcn@latest *)",
-      "PowerShell(npx shadcn@latest add calendar popover card --yes 2>&1)"
+      "PowerShell(npx shadcn@latest add calendar popover card --yes 2>&1)",
+      "Bash(npm run *)",
+      "PowerShell(npm run *)"
     ]
   },
   "enabledMcpjsonServers": [

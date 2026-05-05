@@ -7,6 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 Before generating any code, Claude Code MUST first read and refer to the relevant documentation file(s) in the `/docs` directory. All implementation decisions should be grounded in those docs. If no relevant doc exists, flag this to the user before proceeding.
 
 -/docs/ui.md
+-/docs/data-fetching.md
 
 ## Commands
 
