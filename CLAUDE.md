@@ -8,6 +8,8 @@ Before generating any code, Claude Code MUST first read and refer to the relevan
 
 -/docs/ui.md
 -/docs/data-fetching.md
+-/docs/data-mutations.md
+-/docs/auth.md
 
 ## Commands
 

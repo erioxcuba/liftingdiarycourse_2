@@ -11,17 +11,20 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 export function DatePicker({ date }: { date: Date }) {
   const router = useRouter();
   const [selectedDate, setSelectedDate] = useState(date);
+  const [open, setOpen] = useState(false);
 
   function handleSelect(d: Date | undefined) {
-    if (!d) return;
-    setSelectedDate(d);
-    const params = new URLSearchParams();
-    params.set("date", format(d, "yyyy-MM-dd"));
-    router.push(`/dashboard?${params.toString()}`);
+    if (d) {
+      setSelectedDate(d);
+      const params = new URLSearchParams();
+      params.set("date", format(d, "yyyy-MM-dd"));
+      router.push(`/dashboard?${params.toString()}`);
+    }
+    setOpen(false);
   }
 
   return (
-    <Popover>
+    <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
         <Button variant="outline" className="w-full justify-start gap-2">
           <CalendarIcon className="h-4 w-4" />
